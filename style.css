@@ -1,0 +1,11 @@
+.Titulo_externo{
+    color: forestgreen;
+    font-size: 30px;
+    text-align: center;
+}
+
+.texto_externo{
+    color: aqua;
+    background-color: black;
+    font-size: 30px;
+}
